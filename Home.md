@@ -1,1 +1,1 @@
-Welcome to the dpa-digitalwires-wireq-wordpress-plugin wiki!
+[Plugin-Setup](https://github.com/dpa-newslab/dpa-digitalwires-wireq-wordpress-plugin/wiki/Plugin-Setup)
