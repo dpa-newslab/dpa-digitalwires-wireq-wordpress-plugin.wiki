@@ -7,4 +7,6 @@
 ![image](https://user-images.githubusercontent.com/81689196/154467782-83eedfcb-2fd9-4632-b777-0135c1296493.png)
 
 - Add your wireQ-Endpoint to the plugin's settings and tick the "active"-checkbox
-![image](https://user-images.githubusercontent.com/81689196/154468068-2827021e-cdc3-455b-9c67-74888f471e50.png)
+![image](https://github.com/dpa-newslab/dpa-digitalwires-wireq-wordpress-plugin/assets/81689196/de50df27-8764-4691-9344-aff5c8eaa41b)
+
+You can customize whether new dpa-articles should be published immediately after import or they should be inserted as drafts. You can also decide whether new versions of articles should overwrite an existing one or if they should be inserted as additional (draft-)articles.
